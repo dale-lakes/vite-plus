@@ -2471,7 +2471,7 @@ dependencies = [
 [[package]]
 name = "fspy"
 version = "0.1.0"
-source = "git+https://github.com/voidzero-dev/vite-task.git?rev=82ec12b2956c81f55e40749f65c062ab368a09e7#82ec12b2956c81f55e40749f65c062ab368a09e7"
+source = "git+https://github.com/voidzero-dev/vite-task.git?rev=89613544afe3e001d0c935c75c78697ce42df45f#89613544afe3e001d0c935c75c78697ce42df45f"
 dependencies = [
  "anyhow",
  "bstr",
@@ -2506,7 +2506,7 @@ dependencies = [
 [[package]]
 name = "fspy_detours_sys"
 version = "0.0.0"
-source = "git+https://github.com/voidzero-dev/vite-task.git?rev=82ec12b2956c81f55e40749f65c062ab368a09e7#82ec12b2956c81f55e40749f65c062ab368a09e7"
+source = "git+https://github.com/voidzero-dev/vite-task.git?rev=89613544afe3e001d0c935c75c78697ce42df45f#89613544afe3e001d0c935c75c78697ce42df45f"
 dependencies = [
  "cc",
  "winapi",
@@ -2515,7 +2515,7 @@ dependencies = [
 [[package]]
 name = "fspy_preload_unix"
 version = "0.0.0"
-source = "git+https://github.com/voidzero-dev/vite-task.git?rev=82ec12b2956c81f55e40749f65c062ab368a09e7#82ec12b2956c81f55e40749f65c062ab368a09e7"
+source = "git+https://github.com/voidzero-dev/vite-task.git?rev=89613544afe3e001d0c935c75c78697ce42df45f#89613544afe3e001d0c935c75c78697ce42df45f"
 dependencies = [
  "anyhow",
  "bstr",
@@ -2530,7 +2530,7 @@ dependencies = [
 [[package]]
 name = "fspy_preload_windows"
 version = "0.1.0"
-source = "git+https://github.com/voidzero-dev/vite-task.git?rev=82ec12b2956c81f55e40749f65c062ab368a09e7#82ec12b2956c81f55e40749f65c062ab368a09e7"
+source = "git+https://github.com/voidzero-dev/vite-task.git?rev=89613544afe3e001d0c935c75c78697ce42df45f#89613544afe3e001d0c935c75c78697ce42df45f"
 dependencies = [
  "constcat",
  "fspy_detours_sys",
@@ -2546,7 +2546,7 @@ dependencies = [
 [[package]]
 name = "fspy_seccomp_unotify"
 version = "0.1.0"
-source = "git+https://github.com/voidzero-dev/vite-task.git?rev=82ec12b2956c81f55e40749f65c062ab368a09e7#82ec12b2956c81f55e40749f65c062ab368a09e7"
+source = "git+https://github.com/voidzero-dev/vite-task.git?rev=89613544afe3e001d0c935c75c78697ce42df45f#89613544afe3e001d0c935c75c78697ce42df45f"
 dependencies = [
  "futures-util",
  "libc",
@@ -2563,7 +2563,7 @@ dependencies = [
 [[package]]
 name = "fspy_shared"
 version = "0.0.0"
-source = "git+https://github.com/voidzero-dev/vite-task.git?rev=82ec12b2956c81f55e40749f65c062ab368a09e7#82ec12b2956c81f55e40749f65c062ab368a09e7"
+source = "git+https://github.com/voidzero-dev/vite-task.git?rev=89613544afe3e001d0c935c75c78697ce42df45f#89613544afe3e001d0c935c75c78697ce42df45f"
 dependencies = [
  "bitflags 2.11.0",
  "bstr",
@@ -2582,7 +2582,7 @@ dependencies = [
 [[package]]
 name = "fspy_shared_unix"
 version = "0.0.0"
-source = "git+https://github.com/voidzero-dev/vite-task.git?rev=82ec12b2956c81f55e40749f65c062ab368a09e7#82ec12b2956c81f55e40749f65c062ab368a09e7"
+source = "git+https://github.com/voidzero-dev/vite-task.git?rev=89613544afe3e001d0c935c75c78697ce42df45f#89613544afe3e001d0c935c75c78697ce42df45f"
 dependencies = [
  "anyhow",
  "base64 0.22.1",
@@ -3809,7 +3809,7 @@ dependencies = [
 [[package]]
 name = "materialized_artifact"
 version = "0.0.0"
-source = "git+https://github.com/voidzero-dev/vite-task.git?rev=82ec12b2956c81f55e40749f65c062ab368a09e7#82ec12b2956c81f55e40749f65c062ab368a09e7"
+source = "git+https://github.com/voidzero-dev/vite-task.git?rev=89613544afe3e001d0c935c75c78697ce42df45f#89613544afe3e001d0c935c75c78697ce42df45f"
 dependencies = [
  "tempfile",
 ]
@@ -3817,7 +3817,7 @@ dependencies = [
 [[package]]
 name = "materialized_artifact_build"
 version = "0.0.0"
-source = "git+https://github.com/voidzero-dev/vite-task.git?rev=82ec12b2956c81f55e40749f65c062ab368a09e7#82ec12b2956c81f55e40749f65c062ab368a09e7"
+source = "git+https://github.com/voidzero-dev/vite-task.git?rev=89613544afe3e001d0c935c75c78697ce42df45f#89613544afe3e001d0c935c75c78697ce42df45f"
 dependencies = [
  "xxhash-rust",
 ]
@@ -4041,7 +4041,7 @@ dependencies = [
 [[package]]
 name = "native_str"
 version = "0.0.0"
-source = "git+https://github.com/voidzero-dev/vite-task.git?rev=82ec12b2956c81f55e40749f65c062ab368a09e7#82ec12b2956c81f55e40749f65c062ab368a09e7"
+source = "git+https://github.com/voidzero-dev/vite-task.git?rev=89613544afe3e001d0c935c75c78697ce42df45f#89613544afe3e001d0c935c75c78697ce42df45f"
 dependencies = [
  "bumpalo",
  "bytemuck",
@@ -5770,7 +5770,7 @@ dependencies = [
 [[package]]
 name = "pty_terminal_test_client"
 version = "0.0.0"
-source = "git+https://github.com/voidzero-dev/vite-task.git?rev=82ec12b2956c81f55e40749f65c062ab368a09e7#82ec12b2956c81f55e40749f65c062ab368a09e7"
+source = "git+https://github.com/voidzero-dev/vite-task.git?rev=89613544afe3e001d0c935c75c78697ce42df45f#89613544afe3e001d0c935c75c78697ce42df45f"
 
 [[package]]
 name = "quote"
@@ -8599,6 +8599,7 @@ version = "1.12.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "eab68b56840f69efb0fefbe3ab6661499217ffdc58e2eef7c3f6f69835386322"
 dependencies = [
+ "serde",
  "smallvec 1.15.1",
 ]
 
@@ -8714,7 +8715,7 @@ dependencies = [
 [[package]]
 name = "vite_glob"
 version = "0.0.0"
-source = "git+https://github.com/voidzero-dev/vite-task.git?rev=82ec12b2956c81f55e40749f65c062ab368a09e7#82ec12b2956c81f55e40749f65c062ab368a09e7"
+source = "git+https://github.com/voidzero-dev/vite-task.git?rev=89613544afe3e001d0c935c75c78697ce42df45f#89613544afe3e001d0c935c75c78697ce42df45f"
 dependencies = [
  "globset",
  "thiserror 2.0.18",
@@ -8761,7 +8762,7 @@ dependencies = [
 [[package]]
 name = "vite_graph_ser"
 version = "0.1.0"
-source = "git+https://github.com/voidzero-dev/vite-task.git?rev=82ec12b2956c81f55e40749f65c062ab368a09e7#82ec12b2956c81f55e40749f65c062ab368a09e7"
+source = "git+https://github.com/voidzero-dev/vite-task.git?rev=89613544afe3e001d0c935c75c78697ce42df45f#89613544afe3e001d0c935c75c78697ce42df45f"
 dependencies = [
  "petgraph 0.8.3",
  "serde",
@@ -8861,7 +8862,7 @@ dependencies = [
 [[package]]
 name = "vite_path"
 version = "0.1.0"
-source = "git+https://github.com/voidzero-dev/vite-task.git?rev=82ec12b2956c81f55e40749f65c062ab368a09e7#82ec12b2956c81f55e40749f65c062ab368a09e7"
+source = "git+https://github.com/voidzero-dev/vite-task.git?rev=89613544afe3e001d0c935c75c78697ce42df45f#89613544afe3e001d0c935c75c78697ce42df45f"
 dependencies = [
  "diff-struct",
  "os_str_bytes",
@@ -8893,7 +8894,7 @@ dependencies = [
 [[package]]
 name = "vite_powershell"
 version = "0.1.0"
-source = "git+https://github.com/voidzero-dev/vite-task.git?rev=82ec12b2956c81f55e40749f65c062ab368a09e7#82ec12b2956c81f55e40749f65c062ab368a09e7"
+source = "git+https://github.com/voidzero-dev/vite-task.git?rev=89613544afe3e001d0c935c75c78697ce42df45f#89613544afe3e001d0c935c75c78697ce42df45f"
 dependencies = [
  "vite_path",
  "which",
@@ -8902,7 +8903,7 @@ dependencies = [
 [[package]]
 name = "vite_select"
 version = "0.0.0"
-source = "git+https://github.com/voidzero-dev/vite-task.git?rev=82ec12b2956c81f55e40749f65c062ab368a09e7#82ec12b2956c81f55e40749f65c062ab368a09e7"
+source = "git+https://github.com/voidzero-dev/vite-task.git?rev=89613544afe3e001d0c935c75c78697ce42df45f#89613544afe3e001d0c935c75c78697ce42df45f"
 dependencies = [
  "anyhow",
  "crossterm",
@@ -8955,7 +8956,7 @@ dependencies = [
 [[package]]
 name = "vite_shell"
 version = "0.0.0"
-source = "git+https://github.com/voidzero-dev/vite-task.git?rev=82ec12b2956c81f55e40749f65c062ab368a09e7#82ec12b2956c81f55e40749f65c062ab368a09e7"
+source = "git+https://github.com/voidzero-dev/vite-task.git?rev=89613544afe3e001d0c935c75c78697ce42df45f#89613544afe3e001d0c935c75c78697ce42df45f"
 dependencies = [
  "brush-parser 0.4.0",
  "diff-struct",
@@ -8982,7 +8983,7 @@ dependencies = [
 [[package]]
 name = "vite_str"
 version = "0.1.0"
-source = "git+https://github.com/voidzero-dev/vite-task.git?rev=82ec12b2956c81f55e40749f65c062ab368a09e7#82ec12b2956c81f55e40749f65c062ab368a09e7"
+source = "git+https://github.com/voidzero-dev/vite-task.git?rev=89613544afe3e001d0c935c75c78697ce42df45f#89613544afe3e001d0c935c75c78697ce42df45f"
 dependencies = [
  "compact_str",
  "diff-struct",
@@ -8993,7 +8994,7 @@ dependencies = [
 [[package]]
 name = "vite_task"
 version = "0.0.0"
-source = "git+https://github.com/voidzero-dev/vite-task.git?rev=82ec12b2956c81f55e40749f65c062ab368a09e7#82ec12b2956c81f55e40749f65c062ab368a09e7"
+source = "git+https://github.com/voidzero-dev/vite-task.git?rev=89613544afe3e001d0c935c75c78697ce42df45f#89613544afe3e001d0c935c75c78697ce42df45f"
 dependencies = [
  "anstream",
  "anyhow",
@@ -9042,7 +9043,7 @@ dependencies = [
 [[package]]
 name = "vite_task_client"
 version = "0.0.0"
-source = "git+https://github.com/voidzero-dev/vite-task.git?rev=82ec12b2956c81f55e40749f65c062ab368a09e7#82ec12b2956c81f55e40749f65c062ab368a09e7"
+source = "git+https://github.com/voidzero-dev/vite-task.git?rev=89613544afe3e001d0c935c75c78697ce42df45f#89613544afe3e001d0c935c75c78697ce42df45f"
 dependencies = [
  "native_str",
  "rustc-hash",
@@ -9055,7 +9056,7 @@ dependencies = [
 [[package]]
 name = "vite_task_client_napi"
 version = "0.1.0"
-source = "git+https://github.com/voidzero-dev/vite-task.git?rev=82ec12b2956c81f55e40749f65c062ab368a09e7#82ec12b2956c81f55e40749f65c062ab368a09e7"
+source = "git+https://github.com/voidzero-dev/vite-task.git?rev=89613544afe3e001d0c935c75c78697ce42df45f#89613544afe3e001d0c935c75c78697ce42df45f"
 dependencies = [
  "napi",
  "napi-build",
@@ -9067,7 +9068,7 @@ dependencies = [
 [[package]]
 name = "vite_task_graph"
 version = "0.1.0"
-source = "git+https://github.com/voidzero-dev/vite-task.git?rev=82ec12b2956c81f55e40749f65c062ab368a09e7#82ec12b2956c81f55e40749f65c062ab368a09e7"
+source = "git+https://github.com/voidzero-dev/vite-task.git?rev=89613544afe3e001d0c935c75c78697ce42df45f#89613544afe3e001d0c935c75c78697ce42df45f"
 dependencies = [
  "anyhow",
  "async-trait",
@@ -9078,7 +9079,7 @@ dependencies = [
  "serde_json",
  "thiserror 2.0.18",
  "tracing",
- "vite_graph_ser",
+ "vec1",
  "vite_path",
  "vite_str",
  "vite_workspace",
@@ -9089,7 +9090,7 @@ dependencies = [
 [[package]]
 name = "vite_task_ipc_shared"
 version = "0.0.0"
-source = "git+https://github.com/voidzero-dev/vite-task.git?rev=82ec12b2956c81f55e40749f65c062ab368a09e7#82ec12b2956c81f55e40749f65c062ab368a09e7"
+source = "git+https://github.com/voidzero-dev/vite-task.git?rev=89613544afe3e001d0c935c75c78697ce42df45f#89613544afe3e001d0c935c75c78697ce42df45f"
 dependencies = [
  "native_str",
  "rustc-hash",
@@ -9099,7 +9100,7 @@ dependencies = [
 [[package]]
 name = "vite_task_plan"
 version = "0.1.0"
-source = "git+https://github.com/voidzero-dev/vite-task.git?rev=82ec12b2956c81f55e40749f65c062ab368a09e7#82ec12b2956c81f55e40749f65c062ab368a09e7"
+source = "git+https://github.com/voidzero-dev/vite-task.git?rev=89613544afe3e001d0c935c75c78697ce42df45f#89613544afe3e001d0c935c75c78697ce42df45f"
 dependencies = [
  "anyhow",
  "async-trait",
@@ -9127,7 +9128,7 @@ dependencies = [
 [[package]]
 name = "vite_task_server"
 version = "0.0.0"
-source = "git+https://github.com/voidzero-dev/vite-task.git?rev=82ec12b2956c81f55e40749f65c062ab368a09e7#82ec12b2956c81f55e40749f65c062ab368a09e7"
+source = "git+https://github.com/voidzero-dev/vite-task.git?rev=89613544afe3e001d0c935c75c78697ce42df45f#89613544afe3e001d0c935c75c78697ce42df45f"
 dependencies = [
  "futures",
  "native_str",
@@ -9151,7 +9152,7 @@ version = "0.0.0"
 [[package]]
 name = "vite_workspace"
 version = "0.0.0"
-source = "git+https://github.com/voidzero-dev/vite-task.git?rev=82ec12b2956c81f55e40749f65c062ab368a09e7#82ec12b2956c81f55e40749f65c062ab368a09e7"
+source = "git+https://github.com/voidzero-dev/vite-task.git?rev=89613544afe3e001d0c935c75c78697ce42df45f#89613544afe3e001d0c935c75c78697ce42df45f"
 dependencies = [
  "clap",
  "petgraph 0.8.3",
