@@ -8,6 +8,7 @@ dist/assets/index-Dra_-aT4.js  <variable> kB │ gzip: <variable> kB
 
 ✓ built in <variable>ms
 
+
 > VITE_GREETING=hello vp run build # same env, cache hit
 $ vp build ◉ cache hit, replaying
 transforming...✓ <variable> modules transformed.
@@ -30,3 +31,4 @@ dist/index.html                <variable> kB │ gzip: <variable> kB
 dist/assets/index-Dra_-aT4.js  <variable> kB │ gzip: <variable> kB
 
 ✓ built in <variable>ms
+
