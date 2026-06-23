@@ -183,6 +183,9 @@ catalogs:
     jsonc-parser:
       specifier: ^3.3.1
       version: 3.3.1
+    lightningcss:
+      specifier: ^1.32.0
+      version: 1.32.0
     lint-staged:
       specifier: ^16.2.6
       version: 16.4.0
@@ -525,6 +528,9 @@ importers:
       less:
         specifier: ^4.0.0
         version: 4.4.2
+      lightningcss:
+        specifier: 'catalog:'
+        version: 1.32.0
       postcss:
         specifier: ^8.5.6
         version: 8.5.15
@@ -595,9 +601,6 @@ importers:
       hookable:
         specifier: ^6.0.1
         version: 6.1.1
-      lightningcss:
-        specifier: ^1.32.0
-        version: 1.32.0
       magic-string:
         specifier: ^0.30.21
         version: 0.30.21
