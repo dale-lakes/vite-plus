@@ -183,6 +183,7 @@ minimumReleaseAgeExclude:
   - vitest
   - vue-virtual-scroller
   - lodash-es@4.18.1
+  - '@rolldown/binding-*'
 overrides:
   rolldown: workspace:rolldown@*
   vite: workspace:@voidzero-dev/vite-plus-core@*

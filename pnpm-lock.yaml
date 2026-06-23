@@ -1208,8 +1208,8 @@ importers:
         specifier: 4.1.8
         version: 4.1.8
       '@voidzero-dev/vite-task-client':
-        specifier: ^0.1.1
-        version: 0.1.1
+        specifier: ^0.2.0
+        version: 0.2.0
       artichokie:
         specifier: ^0.4.3
         version: 0.4.3
@@ -4913,8 +4913,8 @@ packages:
   '@vitest/utils@4.1.9':
     resolution: {integrity: sha512-A51o8ymO5PpqlWNnBP9ZHPXDIpuMtTLlGSjN7la4US+LJzoUMyhwjA5QXlm39JexgwHKW4Xjs8Z2d3dLCXOeuA==}
 
-  '@voidzero-dev/vite-task-client@0.1.1':
-    resolution: {integrity: sha512-9zGnSzvzUOKNoMf4zxaDeAyerkvnsXBRWfbTkwhwHsVJFug3j48Et8kr+ulHf3KRdcLr07Np+xDuCvHYVK1k7w==}
+  '@voidzero-dev/vite-task-client@0.2.0':
+    resolution: {integrity: sha512-y932hw4I0qrdlqbDhOC4VS7mtLad+MtXToSVJIZ79Cd7Ib6p4bRuoTRrx6OeedhdPm2yf9+r8ndlhJjn8LbsxQ==}
     engines: {node: '>=18'}
 
   '@vue-macros/common@3.1.2':
@@ -12014,7 +12014,7 @@ snapshots:
       convert-source-map: 2.0.0
       tinyrainbow: 3.1.0
 
-  '@voidzero-dev/vite-task-client@0.1.1': {}
+  '@voidzero-dev/vite-task-client@0.2.0': {}
 
   '@vue-macros/common@3.1.2(vue@3.5.35(typescript@6.0.2))':
     dependencies:

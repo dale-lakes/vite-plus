@@ -6,7 +6,7 @@
   },
   "vite": {
     "repo": "https://github.com/vitejs/vite.git",
-    "branch": "v8.1.0-beta.0",
-    "hash": "5deed202929159c20740897009c56d7ab5d32e28"
+    "branch": "v8.1.0",
+    "hash": "63b14898598fc242ac2d3dd37dafeb39c864befa"
   }
 }
